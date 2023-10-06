@@ -1,4 +1,4 @@
-# Enhance Respectful Communication
+# Respectful Communication
 Desde o lançamento público da [Api do OpenAI](https://platform.openai.com/), eu queria fazer algo com isso. Contudo, meu aprendizado funciona melhor quando defino um propósito além do famigerado "_Hello World_", embora em muitos casos, isso seja o bastante.
 
 Podia ser simples, mas tinha que fazer sentido, mesmo que não tivesse potencial comercial. Foi então que eu me deparei com o seguinte [post](https://www.linkedin.com/feed/update/urn:li:activity:7105852268574339073/) do [Marcelo Gaspar](https://www.linkedin.com/in/mgaspar1/), no [LinkedIn](https://www.linkedin.com/):
