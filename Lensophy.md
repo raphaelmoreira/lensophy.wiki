@@ -28,9 +28,9 @@ Conforme mencionei no início, o objetivo da biblioteca não é ser referência,
 
 > _Mas qualquer um seria capaz de fazer isso!_
 
-Claro que sim! E eu sou "qualquer um". Por isso eu fiz. =)
+Claro que sim! E eu sou "_qualquer um_". Por isso eu fiz. =)
 
-E toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas ou apenas ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
+Logo, toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas avançadas, ou simplesmente ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
 
 Aproveito para fazer uma menção honrosa ao [Gabriel Guarnieri Cardoso](https://www.linkedin.com/in/gabrielgc/), que mesmo sem saber quem eu era, respondeu rápido sobre uma dúvida no entendimento técnico de como comunicar segredos (tokens) entre o GIT e uma aplicação .Net.
 
