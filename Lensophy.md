@@ -24,7 +24,11 @@ Sua simplicidade pode ser ilustrada da seguinte forma:
 [![How to use it](https://dev.azure.com/raphaelmoreira/758a305a-a7fa-4b96-95aa-962c2cf2248c/_apis/git/repositories/27fc1054-4851-4e6d-af8a-a463841dc8c1/items?path=/how-to-use-it.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream)]()
 
 ## Técnicamente falando...
-Conforme mencionei no início, o objetivo da biblioteca não é ser referência, nem ter apelo comercial, nem salvar as tartarugas marinhas e nem impedir o desmatamento da amazônia. Ausente de julgamento ético e regras comportamentais, o pacote é nada mais que uma ideia usada para aprendizado da Api do OpenAI. _Mas qualquer um seria capaz de fazer isso!_ Claro que sim! E eu sou "qualquer um". Por isso eu fiz. =)
+Conforme mencionei no início, o objetivo da biblioteca não é ser referência, nem ter apelo comercial, nem salvar as tartarugas marinhas e nem impedir o desmatamento da amazônia. Ausente de julgamento ético e regras comportamentais, o pacote é nada mais que uma ideia usada para aprendizado da Api do OpenAI. 
+
+> _Mas qualquer um seria capaz de fazer isso!_
+
+Claro que sim! E eu sou "qualquer um". Por isso eu fiz. =)
 
 E toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas ou apenas ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
 
