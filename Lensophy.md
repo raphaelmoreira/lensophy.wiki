@@ -32,7 +32,7 @@ Claro que sim! E eu sou "_qualquer um_". Por isso eu fiz. =)
 
 Logo, toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas avançadas, ou simplesmente ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
 
-Aproveito para fazer uma menção honrosa ao [Gabriel Guarnieri Cardoso](https://www.linkedin.com/in/gabrielgc/), que mesmo sem saber quem eu era, respondeu rápido sobre uma dúvida no entendimento técnico de como comunicar segredos (tokens) entre o GIT e uma aplicação .Net.
+Aproveito para fazer uma menção honrosa ao [Gabriel Guarnieri Cardoso](https://www.linkedin.com/in/gabrielgc/), que mesmo sem saber quem eu era, aceitou meu _invite_ sem noção do LinkedIn, e me auxiliou no entendimento de como comunicar segredos (tokens) entre o GIT e uma aplicação .Net, o qual eu bati cabeça por horas. Foi cirúrgico. Obrigado.
 
 ## Disclaimer
 Se você foi mencionado aqui e deseja ter seu nome dissociado à origem da biblioteca, por favor, me comunique.
