@@ -19,7 +19,7 @@ Além do comentário, Alisson acrescentou o artigo ["Socrates' Triple Filter Tes
 ## A Materialização
 Foi baseado nessas diretrizes filosóficas é que a biblioteca <b>Lensophy</b> (Lens + Philosophy) foi concebida: uma ferramenta para analisar a intensidade da comunicação e sugerir, quando pertinente, uma opção branda e amigável, promovendo sempre a boa comunicação. 
 
-Simples como ilustra a sugestão de uso abaixo:
+Sua simplicidade pode ser ilustrada da seguinte forma:
 
 [![How to use it](https://dev.azure.com/raphaelmoreira/758a305a-a7fa-4b96-95aa-962c2cf2248c/_apis/git/repositories/27fc1054-4851-4e6d-af8a-a463841dc8c1/items?path=/how-to-use-it.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream)]()
 
