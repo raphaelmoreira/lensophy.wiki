@@ -3,7 +3,7 @@
 Desde o lançamento público da [Api do OpenAI](https://platform.openai.com/), eu queria fazer algo com isso. Contudo, meu aprendizado funciona melhor quando defino um propósito além do famigerado "_Hello World_", embora em muitos casos, isso seja o bastante.
 
 ## O Estalo
-A ideia desta prova de conceito deveria ser simples em sua mecânica, mesmo que não tivesse potencial comercial. Foi então que eu me deparei com o seguinte [post](https://www.linkedin.com/feed/update/urn:li:activity:7105852268574339073/) do [Marcelo Gaspar](https://www.linkedin.com/in/mgaspar1/), no [LinkedIn](https://www.linkedin.com/):
+A ideia desta prova de conceito deveria ser a simplicidade da mecânica. Foi então que eu me deparei com o seguinte [post](https://www.linkedin.com/feed/update/urn:li:activity:7105852268574339073/) do [Marcelo Gaspar](https://www.linkedin.com/in/mgaspar1/), no [LinkedIn](https://www.linkedin.com/):
 
 Imagem
 (print do post, a título ilustrativo caso algum dia, o link original mude ou desapareça)
@@ -24,7 +24,7 @@ Simples como ilustra a sugestão de uso abaixo:
 [![How to use it](https://dev.azure.com/raphaelmoreira/758a305a-a7fa-4b96-95aa-962c2cf2248c/_apis/git/repositories/27fc1054-4851-4e6d-af8a-a463841dc8c1/items?path=/how-to-use-it.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream)]()
 
 ## Técnicamente falando...
-Conforme mencionei no início, o objetivo da biblioteca não é salvar as tartarugas, nem impedir o desmatamento da amazônia. Não estou julgando postura ética, muito menos ditando regras comportamentais. O pacote é nada mais que uma ideia usada para aprendizado da Api do OpenAI. Qualquer um poderia fazer isso? Claro! Eu sou "qualquer um". Por isso eu fiz.
+Conforme mencionei no início, o objetivo da biblioteca não é ser referência, nem ter apelo comercial, nem salvar as tartarugas marinhas e nem impedir o desmatamento da amazônia. Ausente de julgamento ético e regras comportamentais, o pacote é nada mais que uma ideia usada para aprendizado da Api do OpenAI. _Mas qualquer um seria capaz de fazer isso!_ Claro que sim! E eu sou "qualquer um". Por isso eu fiz. =)
 
 E toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas ou apenas ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
 
