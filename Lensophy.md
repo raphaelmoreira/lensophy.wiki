@@ -1,12 +1,14 @@
 # Respectful Communication
+
 Desde o lançamento público da [Api do OpenAI](https://platform.openai.com/), eu queria fazer algo com isso. Contudo, meu aprendizado funciona melhor quando defino um propósito além do famigerado "_Hello World_", embora em muitos casos, isso seja o bastante.
 
-Podia ser simples, mas tinha que fazer sentido, mesmo que não tivesse potencial comercial. Foi então que eu me deparei com o seguinte [post](https://www.linkedin.com/feed/update/urn:li:activity:7105852268574339073/) do [Marcelo Gaspar](https://www.linkedin.com/in/mgaspar1/), no [LinkedIn](https://www.linkedin.com/):
+## O Estalo
+A ideia desta prova de conceito deveria ser simples em sua mecânica, mesmo que não tivesse potencial comercial. Foi então que eu me deparei com o seguinte [post](https://www.linkedin.com/feed/update/urn:li:activity:7105852268574339073/) do [Marcelo Gaspar](https://www.linkedin.com/in/mgaspar1/), no [LinkedIn](https://www.linkedin.com/):
 
 Imagem
 (print do post, a título ilustrativo caso algum dia, o link original mude ou desapareça)
 
-A partir dessa premissa, destaco aqui dois comentários que foram a faísca que me guiou na elaboração do propósito da biblioteca:
+A partir dessa premissa, destaco aqui dois comentários que foram as faíscas que me guiaram na elaboração do propósito da biblioteca:
 
 > _"Bem parecido com as três peneiras de Sócrates… acredito q use o mesmo princípio básico. Total sentido."_, por [Alex Tavares](https://www.linkedin.com/in/alex-tavares-620336164/).
 
@@ -14,13 +16,19 @@ A partir dessa premissa, destaco aqui dois comentários que foram a faísca que 
 
 Além do comentário, Alisson acrescentou o artigo ["Socrates' Triple Filter Test"](https://www.weeklywisdomblog.com/post/socrates-triple-filter-test), de [Alex Chen](https://www.weeklywisdomblog.com/profile/alexchen373/profile), onde o autor discorre sobre o tema.
 
-Foi baseado nessas premissas é que <b>Lensophy</b> (Lens + Philosophy) foi concebido: uma ferramenta para analisar a intensidade da comunicação e sugerir, quando pertinente, uma opção mais branda. 
+## A Materialização
+Baseado nessas diretrizes filosóficas é que a biblioteca <b>Lensophy</b> (Lens + Philosophy) foi concebida: uma ferramenta para analisar a intensidade da comunicação e sugerir, quando pertinente, uma opção mais branda e amigável, promovendo sempre a boa comunicação. 
 
-Simples assim.
+Simples como ilustra a sugestão de uso abaixo:
 
-***
+[![How to use it](https://dev.azure.com/raphaelmoreira/758a305a-a7fa-4b96-95aa-962c2cf2248c/_apis/git/repositories/27fc1054-4851-4e6d-af8a-a463841dc8c1/items?path=/how-to-use-it.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream)]()
+
+## Técnicamente falando...
+Conforme mencionei no início, o objetivo da biblioteca não é salvar as tartarugas, nem impedir o desmatamento da amazônia. Não estou julgando postura ética, muito menos ditando regras comportamentais. O pacote é nada mais que uma ideia usada para aprendizado da Api do OpenAI. Qualquer um poderia fazer isso? Claro! Eu sou "qualquer um". Por isso eu fiz.
+
+E toda e qualquer contribuição é bem vinda, seja por vias de melhorar o meu código, sugestões de organização ou técnicas ou apenas ideias. Use o [Issue Tracker]() para tal. Leio e respondo todos.
 
 Aproveito para fazer uma menção honrosa ao [Gabriel Guarnieri Cardoso](https://www.linkedin.com/in/gabrielgc/), que mesmo sem saber quem eu era, respondeu rápido sobre uma dúvida no entendimento técnico de como comunicar segredos (tokens) entre o GIT e uma aplicação .Net.
 
-
-_Obs: se você foi mencionado aqui e deseja ter seu nome dissociado à origem da biblioteca, por favor, me comunique._
+## Disclaimer
+Se você foi mencionado aqui e deseja ter seu nome dissociado à origem da biblioteca, por favor, me comunique.
