@@ -17,7 +17,7 @@ A partir dessa premissa, destaco aqui dois comentários que foram as faíscas qu
 Além do comentário, Alisson acrescentou o artigo ["Socrates' Triple Filter Test"](https://www.weeklywisdomblog.com/post/socrates-triple-filter-test), de [Alex Chen](https://www.weeklywisdomblog.com/profile/alexchen373/profile), onde o autor discorre sobre o tema.
 
 ## A Materialização
-Foi baseado nessas diretrizes filosóficas é que a biblioteca <b>Lensophy</b> (Lens + Philosophy) foi concebida: uma ferramenta para analisar a intensidade da comunicação e sugerir, quando pertinente, uma opção mais branda e amigável, promovendo sempre a boa comunicação. 
+Foi baseado nessas diretrizes filosóficas é que a biblioteca <b>Lensophy</b> (Lens + Philosophy) foi concebida: uma ferramenta para analisar a intensidade da comunicação e sugerir, quando pertinente, uma opção branda e amigável, promovendo sempre a boa comunicação. 
 
 Simples como ilustra a sugestão de uso abaixo:
 
