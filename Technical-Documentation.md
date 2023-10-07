@@ -1,0 +1,1 @@
+Aqui você encontrará toda a documentação da biblioteca, com detalhes adicionais sobre cada decisão técnica.
