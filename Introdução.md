@@ -1,5 +1,3 @@
-# Respectful Communication
-
 Desde o lançamento público da [Api do OpenAI](https://platform.openai.com/), eu queria fazer algo com isso. Contudo, meu aprendizado funciona melhor quando defino um propósito além do famigerado "_Hello World_", embora em muitos casos, isso seja o bastante.
 
 ## O Estalo
