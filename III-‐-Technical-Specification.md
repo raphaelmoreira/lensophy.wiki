@@ -1,1 +1,1 @@
-Aqui você encontrará toda a documentação da biblioteca, com detalhes adicionais sobre cada decisão técnica.
+Here you will find all library documentation, with additional details about each technical decision.
