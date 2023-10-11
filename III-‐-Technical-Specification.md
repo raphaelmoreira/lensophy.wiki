@@ -1,1 +1,0 @@
-Here you will find all library documentation, with additional details about each technical decision.
